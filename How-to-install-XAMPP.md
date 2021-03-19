@@ -29,3 +29,32 @@ If database Stop,
 service mysql stop
 sudo /opt/lampp/lampp start
 ```
+
+
+
+
+**Open Mysql from terminal:**
+
+```
+mamun@hpro:~$ mysql
+ERROR 2002 (HY000): Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2)
+mamun@hpro:~$ sudo mysql
+[sudo] password for mamun: 
+ERROR 2002 (HY000): Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2)
+mamun@hpro:~$ service mysql start
+mamun@hpro:~$ sudo mysql
+Welcome to the MySQL monitor.  Commands end with ; or \g.
+Your MySQL connection id is 8
+Server version: 8.0.23-0ubuntu0.20.04.1 (Ubuntu)
+
+Copyright (c) 2000, 2021, Oracle and/or its affiliates.
+
+Oracle is a registered trademark of Oracle Corporation and/or its
+affiliates. Other names may be trademarks of their respective
+owners.
+
+Type 'help;' or '\h' for help. Type '\c' to clear the current input statement.
+
+mysql> 
+
+```
