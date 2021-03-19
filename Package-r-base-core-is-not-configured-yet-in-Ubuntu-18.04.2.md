@@ -1,0 +1,1 @@
+[Ask Ubuntu](https://askubuntu.com/questions/1158164/package-r-base-core-is-not-configured-yet-in-ubuntu-18-04-2)
