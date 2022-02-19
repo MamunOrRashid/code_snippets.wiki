@@ -1,0 +1,1 @@
+[Special link](https://phoenixnap.com/kb/fix-sub-process-usr-bin-dpkg-returned-error-code-1#:~:text=The%20error%20message%20%E2%80%9CSub%2Dprocess,if%20the%20installer%20becomes%20corrupted.&text=If%20it%20is%20damaged%2C%20any,will%20cause%20this%20error%20message.)
